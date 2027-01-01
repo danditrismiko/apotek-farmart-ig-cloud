@@ -1,0 +1,128 @@
+[
+  {
+    "id": "01_2027-01-02_08-00",
+    "slot": "08-00",
+    "pillar": "Informasi Kesehatan",
+    "title": "5 Kebiasaan Pagi untuk Jaga Daya Tahan Tubuh",
+    "feed_file": "01_2027-01-02_08-00_FEED.jpg",
+    "story_file": "01_2027-01-02_08-00_STORY.jpg",
+    "caption_file": "01_2027-01-02_08-00_caption.txt"
+  },
+  {
+    "id": "02_2027-01-02_20-00",
+    "slot": "20-00",
+    "pillar": "Alat Kesehatan",
+    "title": "Cara Tepat Pakai Termometer Digital",
+    "feed_file": "02_2027-01-02_20-00_FEED.jpg",
+    "story_file": "02_2027-01-02_20-00_STORY.jpg",
+    "caption_file": "02_2027-01-02_20-00_caption.txt"
+  },
+  {
+    "id": "03_2027-01-03_08-00",
+    "slot": "08-00",
+    "pillar": "Pengenalan Produk Obat",
+    "title": "Kenali Arti Logo Lingkaran Obat",
+    "feed_file": "03_2027-01-03_08-00_FEED.jpg",
+    "story_file": "03_2027-01-03_08-00_STORY.jpg",
+    "caption_file": "03_2027-01-03_08-00_caption.txt"
+  },
+  {
+    "id": "04_2027-01-03_20-00",
+    "slot": "20-00",
+    "pillar": "Rekomendasi Obat Penyakit",
+    "title": "Batuk Kering vs Batuk Berdahak",
+    "feed_file": "04_2027-01-03_20-00_FEED.jpg",
+    "story_file": "04_2027-01-03_20-00_STORY.jpg",
+    "caption_file": "04_2027-01-03_20-00_caption.txt"
+  },
+  {
+    "id": "05_2027-01-04_08-00",
+    "slot": "08-00",
+    "pillar": "Susu Kesehatan",
+    "title": "Memilih Susu Tinggi Kalsium",
+    "feed_file": "05_2027-01-04_08-00_FEED.jpg",
+    "story_file": "05_2027-01-04_08-00_STORY.jpg",
+    "caption_file": "05_2027-01-04_08-00_caption.txt"
+  },
+  {
+    "id": "06_2027-01-04_20-00",
+    "slot": "20-00",
+    "pillar": "Pengenalan Produk Obat",
+    "title": "Isi Wajib Kotak P3K Rumah Tangga",
+    "feed_file": "06_2027-01-04_20-00_FEED.jpg",
+    "story_file": "06_2027-01-04_20-00_STORY.jpg",
+    "caption_file": "06_2027-01-04_20-00_caption.txt"
+  },
+  {
+    "id": "07_2027-01-05_08-00",
+    "slot": "08-00",
+    "pillar": "Alat Kesehatan",
+    "title": "Panduan Tensimeter Digital Akurat",
+    "feed_file": "07_2027-01-05_08-00_FEED.jpg",
+    "story_file": "07_2027-01-05_08-00_STORY.jpg",
+    "caption_file": "07_2027-01-05_08-00_caption.txt"
+  },
+  {
+    "id": "08_2027-01-05_20-00",
+    "slot": "20-00",
+    "pillar": "Rekomendasi Obat Penyakit",
+    "title": "Maag & Asam Lambung Naik Malam?",
+    "feed_file": "08_2027-01-05_20-00_FEED.jpg",
+    "story_file": "08_2027-01-05_20-00_STORY.jpg",
+    "caption_file": "08_2027-01-05_20-00_caption.txt"
+  },
+  {
+    "id": "09_2027-01-06_08-00",
+    "slot": "08-00",
+    "pillar": "Informasi Kesehatan",
+    "title": "Mitos vs Fakta Minum Obat",
+    "feed_file": "09_2027-01-06_08-00_FEED.jpg",
+    "story_file": "09_2027-01-06_08-00_STORY.jpg",
+    "caption_file": "09_2027-01-06_08-00_caption.txt"
+  },
+  {
+    "id": "10_2027-01-06_20-00",
+    "slot": "20-00",
+    "pillar": "Alat Kesehatan",
+    "title": "Cara Baca Pulse Oximeter",
+    "feed_file": "10_2027-01-06_20-00_FEED.jpg",
+    "story_file": "10_2027-01-06_20-00_STORY.jpg",
+    "caption_file": "10_2027-01-06_20-00_caption.txt"
+  },
+  {
+    "id": "11_2027-01-07_08-00",
+    "slot": "08-00",
+    "pillar": "Susu Kesehatan",
+    "title": "Susu Khusus Kontrol Gula Darah",
+    "feed_file": "11_2027-01-07_08-00_FEED.jpg",
+    "story_file": "11_2027-01-07_08-00_STORY.jpg",
+    "caption_file": "11_2027-01-07_08-00_caption.txt"
+  },
+  {
+    "id": "12_2027-01-07_20-00",
+    "slot": "20-00",
+    "pillar": "Rekomendasi Obat Penyakit",
+    "title": "Diare? Cegah Dehidrasi Sejak Awal!",
+    "feed_file": "12_2027-01-07_20-00_FEED.jpg",
+    "story_file": "12_2027-01-07_20-00_STORY.jpg",
+    "caption_file": "12_2027-01-07_20-00_caption.txt"
+  },
+  {
+    "id": "13_2027-01-08_08-00",
+    "slot": "08-00",
+    "pillar": "Pengenalan Produk Obat",
+    "title": "Vitamin C, Vitamin D, dan Zinc",
+    "feed_file": "13_2027-01-08_08-00_FEED.jpg",
+    "story_file": "13_2027-01-08_08-00_STORY.jpg",
+    "caption_file": "13_2027-01-08_08-00_caption.txt"
+  },
+  {
+    "id": "14_2027-01-08_20-00",
+    "slot": "20-00",
+    "pillar": "Susu Kesehatan",
+    "title": "Susu Nutrisi Masa Pemulihan",
+    "feed_file": "14_2027-01-08_20-00_FEED.jpg",
+    "story_file": "14_2027-01-08_20-00_STORY.jpg",
+    "caption_file": "14_2027-01-08_20-00_caption.txt"
+  }
+]
