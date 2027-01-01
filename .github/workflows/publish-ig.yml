@@ -1,0 +1,58 @@
+name: Apotek Farmart IG Auto-Publish (08:00 & 20:00 WIB)
+
+on:
+  schedule:
+    # 08:00 WIB = 01:00 UTC
+    - cron: '0 1 * * *'
+    # 20:00 WIB = 13:00 UTC
+    - cron: '0 13 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Simulasi saja tanpa memposting ke Instagram'
+        required: false
+        type: boolean
+        default: false
+      force_slot:
+        description: 'Pilih slot (auto mengikuti jam WIB)'
+        required: false
+        type: choice
+        default: 'auto'
+        options:
+          - auto
+          - 08-00
+          - 20-00
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Publish next IG Feed & Story slot
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_GRAPH_VERSION: v22.0
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+          FORCE_SLOT: ${{ inputs.force_slot || 'auto' }}
+        run: |
+          chmod +x .github/scripts/cloud_publish.sh
+          .github/scripts/cloud_publish.sh
+
+      - name: Commit published log
+        run: |
+          if [ -f cloud-queue/published.json ] && ! git diff --quiet cloud-queue/published.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add cloud-queue/published.json
+            git commit -m "chore: mark IG slot published"
+            git push
+          else
+            echo "Tidak ada perubahan pada cloud-queue/published.json."
+          fi
