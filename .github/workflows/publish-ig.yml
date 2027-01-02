@@ -2,10 +2,14 @@ name: Apotek Farmart IG Auto-Publish (08:00 & 20:00 WIB)
 
 on:
   schedule:
-    # 08:00 WIB = 01:00 UTC
-    - cron: '0 1 * * *'
-    # 20:00 WIB = 13:00 UTC
-    - cron: '0 13 * * *'
+    # 08:00 WIB (01:00 UTC) — 3 menit off-peak agar tidak terlewat antrean menit :00 GitHub
+    - cron: '3 1 * * *'
+    - cron: '18 1 * * *'
+    - cron: '33 1 * * *'
+    # 20:00 WIB (13:00 UTC) — 3 menit off-peak agar tidak terlewat antrean menit :00 GitHub
+    - cron: '3 13 * * *'
+    - cron: '18 13 * * *'
+    - cron: '33 13 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -22,6 +26,10 @@ on:
           - auto
           - 08-00
           - 20-00
+
+concurrency:
+  group: apotek-farmart-ig-publish
+  cancel-in-progress: false
 
 permissions:
   contents: write
